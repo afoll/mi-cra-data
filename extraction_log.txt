@@ -1,0 +1,15 @@
+Download log — 2026-01-28
+Total targets: 48
+Downloaded: 46, Skipped: 0, Failed: 2
+
+FAIL (HTTP 404): 2025.09 — September 2025 report not published by CRA
+FAIL (HTTP 404): 2025.10 — October 2025 report not published by CRA
+
+--- Extraction Log ---
+All 46 PDFs extracted successfully (2 sections each: Medical + Adult-Use, summed).
+
+Data quality notes:
+- 2023-06 and 2023-07: immature_destroyed = 0 because both Medical and Adult-Use sections reported "*N/A" for this field
+- 2025-09 and 2025-10: missing entirely (PDFs not available from CRA website)
+- October months (2022, 2023, 2024) show significantly elevated harvest numbers — appears to be a consistent seasonal pattern, not an extraction error (verified against source PDFs)
+- 2025-12: flowering_destroyed = 252,852 is unusually high — verified correct against source PDF (Medical: 235,285 + Adult-Use: 17,567)
